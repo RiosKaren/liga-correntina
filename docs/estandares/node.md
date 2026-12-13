@@ -29,6 +29,7 @@ e2e/            servidor levantado de verdad
 
 - `app.ts` nunca llama a `listen`: así los tests importan `app`.
 - Handler: valida entrada, llama a una función de lógica, responde. Sin cálculos adentro.
+- En tareas chicas los handlers pueden vivir en `app.ts`; se separan en `<recurso>.routes.ts` al superar 150 líneas.
 - Datos en memoria; se reinician con el servidor.
 
 ## API
