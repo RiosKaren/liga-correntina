@@ -1,7 +1,7 @@
 # Tarjeta de resultado
 
 **Módulo:** react
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 No se ven los partidos ni quién ganó cada uno.

@@ -10,3 +10,8 @@
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev`
+
+## Tarjeta de resultado
+
+Cada partido se muestra en una tarjeta con sus goles y el texto "Ganó <equipo>", "Empate" o "Sin jugar".
+Para probarlo: `npm run dev` y abrir http://localhost:5173.
