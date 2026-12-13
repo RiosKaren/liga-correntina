@@ -24,3 +24,13 @@ Los datos se guardan en memoria.
 El pedido está incompleto a propósito: descubrí qué falta decidir.
 
 Probar a mano: `npm run dev` (puerto 3000)
+
+## Resultados y partidos
+
+- `POST /partidos` carga el resultado de un partido del fixture (201, 400 o 404).
+- `GET /equipos/{id}/partidos` devuelve los partidos del equipo (200 o 404).
+
+```bash
+curl -X POST localhost:3000/partidos -H "Content-Type: application/json" -d '{"fecha":3,"local":"camba-cua","visitante":"mandiyu","golesLocal":2,"golesVisitante":0}'
+curl localhost:3000/equipos/camba-cua/partidos
+```

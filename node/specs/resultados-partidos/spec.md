@@ -1,7 +1,7 @@
 # Resultados y partidos
 
 **Módulo:** node
-**Estado:** aprobada
+**Estado:** implementada
 
 ## Problema
 No se puede cargar el resultado de un partido ni consultar los partidos de un equipo.
