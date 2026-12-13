@@ -1,1 +1,2 @@
 body { font-family: system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+.tarjeta { border: 1px solid #ccc; border-radius: 0.5rem; padding: 0.5rem 1rem; margin-bottom: 0.75rem; }
