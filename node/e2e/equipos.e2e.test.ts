@@ -24,4 +24,17 @@ describe('E2E: servidor levantado', () => {
     expect(res.status).toBe(200)
     expect(await res.json()).toContainEqual({ id: 'boca-unidos', nombre: 'Boca Unidos' })
   })
+
+  it('HU-1 HU-2 carga un resultado y lo ve al consultar el equipo', async () => {
+    const resultado = { fecha: 3, local: 'boca', visitante: 'alvear', golesLocal: 1, golesVisitante: 3 }
+
+    await fetch(`${url}/partidos`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(resultado),
+    })
+    const res = await fetch(`${url}/equipos/alvear/partidos`)
+
+    expect(await res.json()).toContainEqual({ id: 11, ...resultado })
+  })
 })
